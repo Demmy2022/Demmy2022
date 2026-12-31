@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Demmy2022
-- 👀 I’m interested in software engineering
-- 🌱 I’m currently learning software
+- 👀 I’m interested in computational chemical engineering
+- 🌱 I’m currently learning Machine Learning modeling
 - 💞️ I’m looking to collaborate on coding and engineering
 - 📫 How to reach me via my phone number
 
